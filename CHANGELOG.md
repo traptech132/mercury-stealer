@@ -39,13 +39,15 @@
 
 ### Changed
 - Rebranded to **Mercury Stealer** across code, embed, docs, LICENSE and banner.
-- Removed all bundled webhooks; src/config.hpp ships empty and the builder requires --webhook.
+- Removed all bundled webhooks; `src/config.hpp` ships empty and the builder requires `--webhook`.
+- Re-initialized the repository with a single clean Mercury commit (old history removed).
+- Replaced the README banner with the animated Mercury artwork.
 
 ### Known
 - GoFile v1 endpoint may require a token; attachment fallback is capped at 8 MB.
 - Firefox password decryption is not implemented (raw files only).
 - Session validation depends on third-party endpoints and may degrade.
-- Brand/host/webhook strings remain plaintext IOCs.
+- Brand and host strings remain plaintext IOCs.
 
 ## [2.0] — 2026-05-23
 
