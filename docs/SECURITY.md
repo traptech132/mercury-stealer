@@ -18,10 +18,9 @@ of public repos:
    CI secret.
 3. Rotate the webhook if a build log, archive or repository leaks it.
 
-> **Git history:** the repository's existing commits (`089c61b`, `7d4a76f`) predate the
-> Mercury rename. They still contain the original owner's webhook URLs and the old
-> project name. Do not publish this history as-is; create a fresh repository/history (or
-> scrub the old commits) before pushing to GitHub.
+> **History:** this repository was re-initialized for Mercury Stealer; the previous
+> commit history (including earlier webhook URLs and the old project name) is not
+> included. Treat any old clone or fork you still have as containing leaked webhooks.
 
 ## 2. Surface and detection
 

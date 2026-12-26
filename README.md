@@ -6,7 +6,7 @@ documents and system information, packs everything into a ZIP, and exfiltrates i
 GoFile and a Discord webhook.
 
 <p align="center">
-  <img src="assets/banner.png" alt="Mercury Stealer banner" width="100%">
+  <img src="assets/banner.gif" alt="Mercury Stealer — animated banner" width="100%">
 </p>
 
 ![platform](https://img.shields.io/badge/platform-Windows%2010%2F11-blue)
