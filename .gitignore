@@ -1,0 +1,27 @@
+# Build artifacts
+*.o
+*.obj
+*.res
+*.pdb
+*.ilk
+*.exp
+*.lib
+
+# Archives
+*.zip
+*.rar
+*.7z
+
+# Staging / logs
+stealer_log.txt
+sd_*
+SK_*.zip
+
+# OS
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
